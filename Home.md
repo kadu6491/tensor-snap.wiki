@@ -1,5 +1,5 @@
 Welcome to the tensor-snap wiki!
-# >* *  Mobile
+# > Mobile
 ### > > React Native
 ## > Backend
 ### > > Tensorflow
